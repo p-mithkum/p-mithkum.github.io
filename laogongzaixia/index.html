@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻在下by_老攻在下by小说全文_老攻在下by连载更新</title>
+<meta name="description" content="老攻在下by官方主页，收录老攻在下by小说全文、连载章节更新、角色档案与读者书评，按夜更连载与地区热门榜可快速追读。">
+<meta name="keywords" content="老攻在下by,老攻在下by小说,老攻在下by全文,老攻在下by连载">
+<link rel="canonical" href="https://laogongzaixia-by.example.com/">
+<meta property="og:title" content="老攻在下by_老攻在下by小说全文_老攻在下by连载更新">
+<meta property="og:description" content="老攻在下by官方主页，收录老攻在下by小说全文、连载章节更新、角色档案与读者书评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#171b2b;
+  --ink-2:#3c4560;
+  --muted:#657089;
+  --brand:#2f4bd4;
+  --brand-2:#5a74f0;
+  --accent:#c0427a;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --line:#dfe4f2;
+  --soft:#eaeffd;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,50,110,.09);
+  --shadow-hover:0 18px 42px rgba(35,50,110,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:.75rem;height:.75rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--soft);
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--soft);color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;background:var(--brand);color:#fff;
+}
+.btn:hover{background:#2338ad;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--soft);color:var(--brand)}
+.btn-soft{background:var(--soft);color:var(--brand)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:clamp(2.5rem,6vw,4.5rem) 0 3rem;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(900px 420px at 78% 8%,rgba(90,116,240,.20),transparent 62%),
+    radial-gradient(620px 380px at 8% 88%,rgba(192,66,122,.15),transparent 66%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--soft);color:var(--brand);
+  font-size:.82rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.95rem,4.4vw,3rem);margin:1rem 0 .8rem;letter-spacing:-.01em}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:52ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.75rem .7rem;text-align:center}
+.stat b{display:block;font-size:1.18rem;color:var(--brand)}
+.stat small{color:var(--muted);font-size:.78rem}
+.hero-visual{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;
+  box-shadow:var(--shadow);padding:.9rem;
+}
+.hero-visual img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.badge-float{
+  position:absolute;bottom:1.4rem;left:-.6rem;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.55rem .9rem;box-shadow:var(--shadow);font-size:.83rem;font-weight:700;color:var(--ink-2)
+}
+.badge-float em{color:var(--accent);font-style:normal}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:.5rem}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase}
+
+/* ---------- about / overview ---------- */
+.overview-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:start}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose strong{color:var(--ink)}
+.side-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.side-card h3{font-size:1.05rem;margin-bottom:.8rem}
+.side-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.side-card li{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;color:var(--ink-2);border-bottom:1px dashed var(--line);padding-bottom:.5rem}
+.side-card li:last-child{border-bottom:0;padding-bottom:0}
+.side-card li b{color:var(--brand)}
+
+/* ---------- chapters ---------- */
+.chapter-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.9rem;list-style:none;padding:0;margin:0}
+.chapter-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  display:flex;flex-direction:column;gap:.35rem;transition:.22s;
+}
+.chapter-list li:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#c3cff5}
+.chapter-list .ch-no{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:.06em}
+.chapter-list .ch-title{font-weight:700;color:var(--ink)}
+.chapter-list .ch-meta{font-size:.8rem;color:var(--muted)}
+
+/* ---------- filter / search ---------- */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.8rem;
+}
+.search-field{display:flex;gap:.5rem;flex:1 1 260px;min-width:0}
+.search-field input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;
+  font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.search-field input:focus{border-color:var(--brand);outline:2px solid rgba(47,75,212,.18)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.4rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{background:var(--soft);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.post-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.25s;
+}
+.post-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.post-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--soft)}
+.post-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.post-card:hover .thumb img{transform:scale(1.05)}
+.post-body{padding:1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.post-body .meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.post-body h3{font-size:1.08rem}
+.post-body p{color:var(--ink-2);font-size:.93rem;margin:0;flex:1}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.3rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fbfcff;
+  color:var(--ink-2);border-radius:999px;padding:.34rem .78rem;font-size:.83rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{background:var(--soft);color:var(--brand)}
+.icon-btn[aria-pressed="true"]{background:var(--soft);border-color:var(--brand-2);color:var(--brand)}
+.icon-btn[aria-pressed="true"].fav{color:var(--accent);border-color:var(--accent);background:#fdeef4}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:var(--card);
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- cast ---------- */
+.cast-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.cast-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);transition:.25s}
+.cast-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.avatar{width:58px;height:58px;border-radius:50%;overflow:hidden;margin-bottom:.7rem;background:var(--soft)}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.cast-card h3{font-size:1.05rem;margin-bottom:.15rem}
+.cast-card .role{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em;display:block;margin-bottom:.5rem}
+.cast-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--soft)}
+.faq-q .chev{color:var(--brand);font-size:1.15rem;transition:transform .2s}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.15rem 1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#243580,#3c58c8 55%,#7a3a86);
+  color:#eef1ff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:#fff;margin-bottom:.5rem}
+.cta-band p{margin:0;color:#d6ddff;max-width:56ch}
+.cta-band .btn{background:#fff;color:#243580}
+.cta-band .btn:hover{background:#e6ebff}
+
+/* ---------- footer ---------- */
+.site-footer{background:#141a30;color:#b9c3e0;padding:2.4rem 0 1.2rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b9c3e0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfd7f5}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f9bbd}
+
+/* ---------- floating ---------- */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,14px);z-index:70;
+  background:#141a30;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(20,26,48,.35);opacity:0;visibility:hidden;transition:.28s;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .overview-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    display:none;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.25rem}
+  .site-nav a{padding:.6rem .8rem}
+  .hero{padding-top:1.6rem}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .badge-float{left:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{padding:.65rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="老攻在下by 首页">
+      <span class="dot" aria-hidden="true"></span>老攻在下by
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="site-nav" id="siteNav" aria-label="主要导航">
+      <ul>
+        <li><a href="#intro" class="active">作品简介</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#stories">栏目精选</a></li>
+        <li><a href="#cast">人物设定</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#follow">追更方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">夜更连载 · 都市情感长文</span>
+        <h1 id="heroTitle">《<span>老攻在下by</span>》官方追读页</h1>
+        <p class="lead">这里汇总《老攻在下by》的连载进度、角色档案与读者书评。作品围绕"谁在关系里低头"这一母题展开，用克制的笔法写成年人的情绪账与生活账，每晚十点半更新一章，周四加更。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#stories">查看栏目精选</a>
+          <a class="btn btn-ghost" href="#chapters">章节速览</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>132</b><small>已更章节</small></div>
+          <div class="stat"><b>9.4</b><small>读者评分</small></div>
+          <div class="stat"><b>48万</b><small>累计追读</small></div>
+          <div class="stat"><b>22:30</b><small>每日更新</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色下的城市街道，《老攻在下by》故事开场场景" loading="eager" width="900" height="675">
+        <span class="badge-float">本周热度 <em>↑ 18%</em></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="introTitle">作品简介：一部写"退让"与"边界"的长篇都市故事</h2>
+        <p>了解《老攻在下by》的创作缘起、结构安排与更新节奏。</p>
+      </div>
+      <div class="overview-grid">
+        <div class="prose">
+          <p><strong>《老攻在下by》</strong>是一部以现代都市为底色的长篇情感叙事，故事从一场看似普通的合租开始。主角程野是一名情绪稳定得近乎迟钝的建筑结构工程师，另一位主角陆行远则是习惯了发号施令的项目负责人。两个人都懂得如何在职场里占据上风，却在同一间屋子里不断计算"谁先低头"的成本。</p>
+          <p>作品的名字本身就是一句提示："在下"不是卑微，而是一种主动选择的姿态。作者没有把退让写成牺牲，而是把它写成成年人之间一种可谈判的相处方式。每一章都以一个具体的生活细节推进——一份凉掉的外卖、一次关于空调温度的争执、一句没说出口的道歉，把情绪账算得清楚又不煽情。</p>
+          <p>在结构上，《老攻在下by》采用双线交错：明线是两位主角从陌生到并肩的关系变化，暗线是程野与原生家庭之间那笔一直没有结清的长账。两条线在第三卷路口交汇，也解释了为什么程野总在最该强硬的时候选择沉默。这种设计让<strong>老攻在下by小说</strong>的阅读体验偏向慢热，但回头重读时，早期的细节会逐层显影。</p>
+          <p>更新节奏方面，作品保持每日二十二点三十分更新一章，周四加更，月末集中放出番外。已连载的一百三十二章覆盖四个完整卷目，第五卷正在写城市更新项目的线。读者普遍认为，这个阶段的<strong>老攻在下by更新</strong>进入了全书最扎实的一段。</p>
+          <p>需要说明的是，《老攻在下by》并不依赖强情节推动。它更接近生活流的写法：一段对话可以拖很久，一个转身可以停在一句话中间。喜欢快节奏的读者可能会觉得慢，但如果你愿意读完第一卷，会理解作者为什么这么写。全文可以在本站的栏目精选里按标签筛读，方便对照回看。</p>
+        </div>
+        <aside class="side-card" aria-label="作品档案">
+          <h3>作品档案</h3>
+          <ul>
+            <li><span>作品名</span><b>老攻在下by</b></li>
+            <li><span>类型</span><b>都市 / 情感</b></li>
+            <li><span>卷目</span><b>5 卷</b></li>
+            <li><span>已更</span><b>132 章</b></li>
+            <li><span>更新</span><b>每日 22:30</b></li>
+            <li><span>状态</span><b>连载中</b></li>
+            <li><span>阅读时长</span><b>约 6 分钟 / 章</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Chapters</span>
+        <h2 id="chTitle">章节速览：近期更新的六个节点</h2>
+        <p>以下为第五卷开篇至今的关键章节，可作为回读入口。</p>
+      </div>
+      <ul class="chapter-list">
+        <li>
+          <span class="ch-no">第 127 章</span>
+          <span class="ch-title">两把钥匙</span>
+          <span class="ch-meta">主线推进 · 关系转折 · 约 6 分钟</span>
+        </li>
+        <li>
+          <span class="ch-no">第 128 章</span>
+          <span class="ch-title">不该由他先开口</span>
+          <span class="ch-meta">对话密集 · 情绪高点 · 约 7 分钟</span>
+        </li>
+        <li>
+          <span class="ch-no">第 129 章</span>
+          <span class="ch-title">雨天的图纸</span>
+          <span class="ch-meta">伏笔回收 · 细节暗线 · 约 5 分钟</span>
+        </li>
+        <li>
+          <span class="ch-no">第 130 章</span>
+          <span class="ch-title">加更番外：凌晨三点的电梯</span>
+          <span class="ch-meta">番外 · 日常小品 · 约 4 分钟</span>
+        </li>
+        <li>
+          <span class="ch-no">第 131 章</span>
+          <span class="ch-title">谁在记账</span>
+          <span class="ch-meta">结构章 · 回望第一卷 · 约 6 分钟</span>
+        </li>
+        <li>
+          <span class="ch-no">第 132 章</span>
+          <span class="ch-title">把话说完整</span>
+          <span class="ch-meta">卷末 · 全篇转折 · 约 8 分钟</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="stTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Featured</span>
+        <h2 id="stTitle">栏目精选：老攻在下by 的六个追读角度</h2>
+        <p>按关键词筛选，可快速定位你关心的内容。</p>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="内容筛选">
+        <div class="search-field">
+          <input type="search" id="searchInput" placeholder="搜索关键词，例如：边界、番外、工程" aria-label="搜索栏目内容">
+          <button class="btn btn-soft" type="button" id="clearBtn">清空</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn" type="button" aria-pressed="true" data-tag="全部">全部</button>
+          <button class="tag-btn" type="button" aria-pressed="false" data-tag="情节解析">情节解析</button>
+          <button class="tag-btn" type="button" data-tag="人物">人物</button>
+          <button class="tag-btn" type="button" data-tag="番外" aria-pressed="false">番外</button>
+          <button class="tag-btn" type="button" data-tag="书评" aria-pressed="false">书评</button>
+          <button class="tag-btn" type="button" data-tag="更新">更新</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="post-card" data-tags="情节解析 更新">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=700&q=70" alt="城市建筑玻璃幕墙细节，对应《老攻在下by》工程线情节" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>情节解析</span><span>12 月 2 日</span></div>
+            <h3>第五章为什么把争执写在一张图纸前面</h3>
+            <p>程野在会议室里第一次没有让步，不是因为图纸出问题，而是因为图纸不能出问题。这一章用工作场景替代了情感摊牌，把两个人的权力关系说得比任何台词都清楚。</p>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="186">👍 <span class="num">186</span></button>
+              <button class="icon-btn fav fab-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="老攻在下by：第五章争执与图纸">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tags="人物">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="两位成年人在室内交谈，对应《老攻在下by》双主角对话场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>人物</span><span>12 月 1 日</span></div>
+            <h3>程野的沉默不是性格，是成本计算</h3>
+            <p>很多读者把程野读成"温吞"，但重读第一卷会发现，他的沉默每次都有代价评估。他不怕冲突，只是不愿意为一句话支付不成比例的情绪成本。</p>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="241">👍 <span class="num">241</span></button>
+              <button class="icon-btn fav fab-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="老攻在下by：程野的沉默不是性格，是成本计算">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tags="书评">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="翻开的书页与台灯，《老攻在下by》读者书评配图" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>书评</span><span>11 月 30 日</span></div>
+            <h3>读完一百二十章，我改了对"在下"两个字的理解</h3>
+            <p>最初以为书名在强调位置，读完才发现它在讲分寸。退让不是低人一等，而是清楚知道哪些事值得让、哪些事不能让。这是《老攻在下by全文》最值得回看的部分。</p>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="312">👍 <span class="num">312</span></button>
+              <button class="icon-btn fav fab-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="老攻在下by：读完一百二十章，我改了对在下两个字的理解">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tags="番外 更新">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="清晨薄雾中的山路，《老攻在下by》番外场景配图" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>番外</span><span>11 月 28 日</span></div>
+            <h3>番外合集：那些没写进正文的安静中午</h3>
+            <p>番外番外不推进主线，却补了很多日常缝隙：一起修坏掉的台灯、争论晚饭煮面还是煮饭、在车里多坐了十分钟才上楼。这些片段让两个人的关系显得有重量。</p>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="158">👍 <span class="num">158</span></button>
+              <button class="icon-btn fav fab-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="老攻在下by：番外合集，那些没写进正文的安静中午">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tags="情节解析 人物">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="城市夜景灯光，《老攻在下by》原生家庭暗线解析配图" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>情节解析</span><span>11 月 26 日</span></div>
+            <h3>陆行远为何总在最后一步收手</h3>
+            <p>陆行远的强势是一种职业习惯，他的收手则来自另一套逻辑。第十七章那通没打完的电话，是理解这个人物最关键的一处伏笔，也解释了后面所有的退场方式。</p>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="203">👍 <span class="num">203</span></button>
+              <button class="icon-btn fav fab-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="老攻在下by：陆行远为何总在最后一步收手">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tags="更新 书评">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="黄昏林间小路，《老攻在下by》卷末更新预告配图" loading="lazy" width="700" height="438">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>更新</span><span>11 月 24 日</span></div>
+            <h3>第五卷安排：从一百三十三章开始加速</h3>
+            <p>卷末两章把两条线的距离压到最近，第五卷会正面处理程野和家里那笔旧账。作者在作者说里提到，接下来每章字数会略微增加，但更新频率保持不变。</p>
+            <div class="post-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="174">👍 <span class="num">174</span></button>
+              <button class="icon-btn fav fab-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="老攻在下by：第五卷安排，从一百三十三章开始加速">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-hint" id="emptyHint" hidden>没有匹配的内容，换个关键词或切换标签试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast" aria-labelledby="castTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cast</span>
+        <h2 id="castTitle">人物设定：四位撑起叙事的人</h2>
+        <p>人物关系是《老攻在下by》的骨架，设定细节决定了每一次对话的分量。</p>
+      </div>
+      <div class="cast-grid">
+        <article class="cast-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="程野人物形象示意，定位为情绪稳定的结构工程师" loading="lazy" width="200" height="200"></div>
+          <h3>程野</h3>
+          <span class="role">主角 · 建筑结构工程师</span>
+          <p>习惯把情绪折算成可衡量的东西，说话慢，做决定快。他的问题不是不会拒绝，而是总把拒绝推迟到已经来不及的那天。</p>
+        </article>
+        <article class="cast-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=70" alt="陆行远人物形象示意，定位为项目负责人" loading="lazy" width="200" height="200"></div>
+          <h3>陆行远</h3>
+          <span class="role">主角 · 项目负责人</span>
+          <p>控制欲强但守规矩，擅长在冲突里维持体面。他真正害怕的场面，是对方替他做了退让，而他没来得及道谢。</p>
+        </article>
+        <article class="cast-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=70" alt="沈昭人物形象示意，定位为结构组同事" loading="lazy" width="200" height="200"></div>
+          <h3>沈昭</h3>
+          <span class="role">配角 · 结构组同事</span>
+          <p>全篇的旁观者与提醒者。她说的话不多，但每次开口都在指出两位主角避而不谈的那件事。</p>
+        </article>
+        <article class="cast-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="程父人物形象示意，定位为程野的父亲" loading="lazy" width="200" height="200"></div>
+          <h3>程父</h3>
+          <span class="role">配角 · 程野的父亲</span>
+          <p>笔墨极少，却是暗线的中心。他不说重话，只把期待摆在那里，让程野每一次退让都有了追溯的方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于追读与更新</h2>
+        <p>点击问题展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">《老攻在下by》目前更新到哪一章？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>截至 2026 年 12 月 3 日，《老攻在下by》已连载至第一百三十二章，第五卷正在进行中，每日二十二点三十分更新，周四加更，月末放出番外。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有看过前文，可以直接从第五卷开始读吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以，但会损失一部分回望的乐趣。第五卷大量引用了第一、二卷的细节，比如雨天图纸和那通没打完的电话。建议从第一卷第三章开始，用一两天补完再进入新卷。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">番外算正篇吗，会影响主线理解吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>番外不推进主线，但补充了二人相处的日常细节。你可以先读正文，之后再把番外当作调剂；如果时间充裕，按发布时间顺序连读，情绪会更连贯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在哪里可以看到老攻在下by全文与章节回读？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本页的栏目精选按标签整理了情节解析、人物、番外与书评，章节速览给出近期六个关键节点，配合页内锚点可以快速定位你要回看的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品的更新节奏会调整吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>作者说明目前保持每日一更、周四加更的安排。若遇到节假日或工作安排变化，会在章节末尾的追加说明中提前告知，不会临时断更。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="follow" aria-labelledby="followTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="followTitle">追更方式：把每晚十点半留给《老攻在下by》</h2>
+          <p>收藏本页即可按卷回读，精选栏目会随连载同步更新解析与书评。你也可以通过分享链接，把某一章的讨论发给同读的朋友。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn" type="button" id="shareBtn">分享本页</button>
+          <a class="btn btn-ghost" href="#chapters">回到章节速览</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>老攻在下by</h3>
+        <p>《老攻在下by》官方追读页，收集连载章节速览、人物设定、情节解析与读者书评，帮助读者按卷回读、按标签筛选。页面内容围绕老攻在下by小说展开，更新信息仅供参考。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#stories">栏目精选</a></li>
+          <li><a href="#cast">人物设定</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词入口</h3>
+        <ul>
+          <li><a href="#intro">老攻在下by全文</a></li>
+          <li><a href="#chapters">老攻在下by连载更新</a></li>
+          <li><a href="#cast">老攻在下by人物设定</a></li>
+          <li><a href="#stories">老攻在下by书评</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老攻在下by 追读页 · 内容为主体创作与读者整理</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"老攻在下by",
+  "url":"https://laogongzaixia-by.example.com/",
+  "description":"老攻在下by官方追读页，收录老攻在下by小说全文、连载章节更新、角色档案与读者书评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"老攻在下by 追读页"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://laogongzaixia-by.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.closest('.faq-item');
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      numEl.textContent = pressed ? base : base + 1;
+    }
+  });
+
+  /* 收藏切换 */
+  document.addEventListener('click', function(e){
+    var favBtn = e.target.closest('.fab-btn');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已收藏该栏目，可在追读时回看');
+    }
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy-btn');
+    if(btn){
+      var text = btn.dataset.copy || document.title;
+      copyText(text).then(function(){
+        toast('已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动选择文本');
+      });
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else {
+      copyText(url).then(function(){
+        toast('链接已复制，欢迎分享给同读的朋友');
+      }).catch(function(){
+        toast('请手动复制浏览器地址进行分享');
+      });
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearBtn');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .post-card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var kwOk = (!kw) || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.hidden = shown > 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    activeTag = btn.dataset.tag;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
